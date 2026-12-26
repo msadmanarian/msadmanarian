@@ -1,7 +1,19 @@
 # Sadman Arian
 
 I am a final-year CSE student focused on applied AI, computer graphics, systems programming, and problem-solving projects that combine technical correctness with visual clarity.
+##Football Arena
 
+<p align="center">
+  <a href="https://msadmanarian.github.io/pixel-football-arena/">
+    <img src="YOUR-GAME-THUMBNAIL-URL"
+         width="100%"
+         alt="Play my Pixel Football Arena">
+  </a>
+  <br>
+  <a href="https://msadmanarian.github.io/pixel-football-arena/">
+    🕹️ PLAY THE GAME
+  </a>
+</p>
 ## Current interests
 
 - applied AI and agentic systems
